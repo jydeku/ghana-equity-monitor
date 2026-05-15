@@ -200,7 +200,7 @@ def preview_ghana_findings(df: pd.DataFrame):
 
     # Account ownership trend
     ownership = df[
-        (df["country_code"] == "GH") &
+        (df["country_name"] == "Ghana") &
         (df["indicator_code"] == "account_t_d") &
         (df["value"].notna())
     ].sort_values("year")
@@ -212,13 +212,13 @@ def preview_ghana_findings(df: pd.DataFrame):
 
     # Gender gap
     female = df[
-        (df["country_code"] == "GH") &
+        (df["country_name"] == "Ghana") &
         (df["indicator_code"] == "account_t_d_1") &
         (df["value"].notna())
     ].sort_values("year")
 
     male = df[
-        (df["country_code"] == "GH") &
+        (df["country_name"] == "Ghana") &
         (df["indicator_code"] == "account_t_d_2") &
         (df["value"].notna())
     ].sort_values("year")
@@ -238,13 +238,13 @@ def preview_ghana_findings(df: pd.DataFrame):
 
     # Registered vs active gap
     registered = df[
-        (df["country_code"] == "GH") &
+        (df["country_name"] == "Ghana") &
         (df["indicator_code"] == "account_t_d") &
         (df["value"].notna())
     ].sort_values("year")
 
     active = df[
-        (df["country_code"] == "GH") &
+        (df["country_name"] == "Ghana") &
         (df["indicator_code"] == "gf7_n") &
         (df["value"].notna())
     ].sort_values("year")
