@@ -1,0 +1,65 @@
+# Environment variables - NEVER commit secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+cicids-env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# dbt
+target/
+dbt_packages/
+logs/
+*.log
+
+# Data files - never commit raw data
+*.csv
+*.parquet
+*.json.gz
+*.zip
+*.duckdb
+*.db
+
+# Azure credentials
+azure.json
+service_account*.json
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes
+postgres_data/
+minio_data/
+
+# Airflow
+airflow.db
+airflow.cfg
+standalone_admin_password.txt

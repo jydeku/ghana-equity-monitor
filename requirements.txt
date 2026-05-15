@@ -1,0 +1,36 @@
+# Data ingestion
+requests==2.31.0
+pandas==2.2.0
+numpy==1.26.4
+openpyxl==3.1.2
+xlrd==2.0.1
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.27
+
+# dbt
+dbt-core==1.7.6
+dbt-postgres==1.7.6
+
+# Orchestration
+apache-airflow==2.8.2
+
+# Dashboard
+streamlit==1.31.1
+plotly==5.18.0
+altair==5.2.0
+
+# Azure (for migration)
+azure-storage-blob==12.19.0
+azure-identity==1.15.0
+azure-mgmt-sql==3.0.1
+
+# Testing
+pytest==8.0.0
+pytest-cov==4.1.0
+
+# Utilities
+python-dotenv==1.0.1
+loguru==0.7.2
+pydantic==2.6.1
